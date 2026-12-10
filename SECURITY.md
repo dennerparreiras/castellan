@@ -4,7 +4,7 @@ Castellan is built to run maintenance actions on a Windows PC. A bug in the safe
 
 ## Reporting
 
-Use [GitHub Private Vulnerability Reporting](https://github.com/dennerparreiras/castellan/security/advisories/new) once the repository has that feature turned on. Until then, email [office@dennerparreiras.com](mailto:office@dennerparreiras.com) with the subject `Castellan security`.
+Use [GitHub Private Vulnerability Reporting](https://github.com/dennerparreiras/castellan/security/advisories/new) once the repository has that feature turned on. Until then, email [denner@dpinfotech.com.br](mailto:denner@dpinfotech.com.br) with the subject `Castellan security`.
 
 Include the version (`castellan about`), the command you ran, and what you expected. Do not include passwords, product keys, Wi-Fi credentials, or the contents of personal files.
 
