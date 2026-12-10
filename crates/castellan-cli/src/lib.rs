@@ -360,7 +360,7 @@ struct StatusJson {
     name = "castellan",
     version,
     about = "The keeper of your machine.",
-    author = "Denner Parreiras <dennerparreiras@gmail.com>"
+    author = "Denner Parreiras <denner@dpinfotech.com.br>"
 )]
 struct Cli {
     /// Print machine-readable JSON. No persona.
