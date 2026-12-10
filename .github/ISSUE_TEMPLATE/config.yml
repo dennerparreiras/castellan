@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Security report
     url: https://github.com/dennerparreiras/castellan/security/advisories/new
-    about: Private vulnerability reports. Email dennerparreiras@gmail.com if private reporting is not enabled yet.
+    about: Private vulnerability reports. Email denner@dpinfotech.com.br if private reporting is not enabled yet.
