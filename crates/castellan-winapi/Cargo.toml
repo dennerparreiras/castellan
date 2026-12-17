@@ -11,7 +11,7 @@ description = "Safe wrappers around the Win32 calls Castellan is allowed to make
 
 [dependencies]
 thiserror.workspace = true
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_Storage_FileSystem",
     "Win32_System_LibraryLoader",
