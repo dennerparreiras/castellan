@@ -1,6 +1,16 @@
 [advisories]
 yanked = "deny"
 unmaintained = "all"
+# Linux-only crates pulled in by Tauri. Castellan ships Windows binaries, so these
+# never enter the product build. No maintained replacement exists on the Tauri 2.12
+# line: gtk 0.18 still uses proc-macro-error, and zbus 5 still uses the split
+# zvariant / zbus_names crates. Revisit when Tauri moves off those stacks.
+ignore = [
+    { id = "RUSTSEC-2024-0370", reason = "proc-macro-error comes from Tauri's Linux gtk/glib stack; no maintained release exists" },
+    { id = "RUSTSEC-2026-0370", reason = "zvariant 5 is Linux-only via tauri-plugin-single-instance; zbus 6 is not on that plugin yet" },
+    { id = "RUSTSEC-2026-0371", reason = "zbus_names 4 is Linux-only via tauri-plugin-single-instance; zbus 6 is not on that plugin yet" },
+    { id = "RUSTSEC-2026-0372", reason = "zvariant_derive 5 is Linux-only via tauri-plugin-single-instance; zbus 6 is not on that plugin yet" },
+]
 
 [licenses]
 version = 2
