@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-11-28. Product version 0.1.0. This is not v1.0.
+Updated 2026-12-28. Product version 0.1.0. This is not v1.0.
 
 Two plans drive the work: `CASTELLAN_MASTER_PLAN.md` (the functional and safety specification) and `CASTELLAN_GUI_MASTER_PLAN.md` (the desktop app, milestones G0–G12, where every feature must work at release).
 
@@ -41,7 +41,7 @@ These wait for Denner Parreiras. The rest of the work does not.
 | Scoop bucket repository | Ask before creating `dennerparreiras/scoop-bucket`. |
 | Real-machine validation of a live sweep | Only after the handle-based deleter is reviewed, and only with an explicit request. Not during development. |
 | MCP client validation | After the stdio server exists, sit with one real client. |
-| `wezterm-bidi` (Unicode-DFS-2016) and `terminfo` (WTFPL) are in the dependency tree from before G0 and are not on the license allow list | Check whether `cargo deny check` passes in CI. If not, allow Unicode-DFS-2016 and add a named exception for `terminfo`, or drop the feature that pulls them in. |
+| `wezterm-bidi` (Unicode-DFS-2016) and `terminfo` (WTFPL) are in the dependency tree from before G0 and are not on the license allow list | `cargo deny check` licenses passed on 2026-12-28. No extra license exception is required for those two crates today. |
 | Final logo (G1) | Pick one of the three crest variations G1 will put in `docs/brand/logo-options.md`. The G0 icon is a draft. |
 | `CASTELLAN_MASTER_PLAN.md` is not committed | It names a folder on the maintainer's PC. Commit a copy without that path, so sessions working in their own worktrees can read the specification. |
 
